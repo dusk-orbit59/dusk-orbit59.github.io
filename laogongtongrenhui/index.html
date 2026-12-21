@@ -1,0 +1,941 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老攻同人毁童年_童年IP同人二创观察_老攻同人毁童年作品解读</title>
+<meta name="description" content="老攻同人毁童年专题：梳理童年IP同人二创的流行现象，盘点老攻同人毁童年代表作品、读者争议与创作边界，提供创作者与读者参考。">
+<meta name="keywords" content="老攻同人毁童年,老攻同人,同人毁童年,童年IP二创">
+<meta name="author" content="老攻同人毁童年编辑部">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="老攻同人毁童年_童年IP同人二创观察_老攻同人毁童年作品解读">
+<meta property="og:description" content="从童年IP同人二创的流行现象出发，盘点老攻同人毁童年代表作品、争议与创作边界。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"老攻同人毁童年",
+  "url":"https://example.com/laogong-tongren-huitongnian/",
+  "description":"老攻同人毁童年专题：梳理童年IP同人二创的流行现象，盘点代表作品、读者争议与创作边界。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"老攻同人毁童年编辑部"},
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#4a5fb5;
+  --brand-deep:#2f3b7d;
+  --brand-soft:#e8ecf9;
+  --accent:#e08a3c;
+  --accent-soft:#fbeee0;
+  --ink:#1d2130;
+  --ink-soft:#565c72;
+  --line:#dfe3ef;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(46,59,125,.10);
+  --shadow-lg:0 14px 40px rgba(46,59,125,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.4vw + .85rem,1.06rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1vw + .8rem,1.35rem);
+  letter-spacing:.5px;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.85rem;height:.85rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.4rem .7rem;border-radius:8px;color:var(--ink-soft);
+  font-size:.92rem;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(circle at 12% 18%,rgba(224,138,60,.16),transparent 42%),
+    radial-gradient(circle at 88% 76%,rgba(74,95,181,.20),transparent 46%),
+    linear-gradient(160deg,#fbfbfe,#eef1fb 62%,#e6eaf8);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.4rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,3vw,3rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.7rem,3.1vw + .6rem,2.75rem);
+  line-height:1.32;margin:0 0 1rem;letter-spacing:.5px;color:var(--brand-deep);
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{color:var(--ink-soft);font-size:clamp(1rem,.4vw + .92rem,1.1rem);margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;
+  padding:.62rem 1.25rem;font-weight:600;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:.22s;text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(74,95,181,.32)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);background:#fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-soft);padding:.55rem .9rem;border-top:1px solid var(--line)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem .9rem;text-align:center}
+.stat b{display:block;font-size:1.3rem;color:var(--brand-deep);line-height:1.3}
+.stat span{font-size:.8rem;color:var(--ink-soft)}
+
+/* Sections */
+section{padding:clamp(2.2rem,4vw,3.6rem) 0}
+.section-head{max-width:760px;margin-bottom:1.6rem}
+.section-head h2{
+  font-size:clamp(1.35rem,1.4vw + .9rem,1.9rem);
+  margin:0 0 .5rem;color:var(--brand-deep);line-height:1.35;
+}
+.section-head p{margin:0;color:var(--ink-soft)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--accent);background:var(--accent-soft);border-radius:999px;
+  padding:.2rem .7rem;margin-bottom:.6rem;text-transform:uppercase;
+}
+
+/* Cards */
+.grid{display:grid;gap:1.15rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;box-shadow:var(--shadow);
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c6cfee}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-deep);
+  background:var(--brand-soft);border-radius:999px;padding:.15rem .6rem;align-self:flex-start;
+}
+.card h3{margin:0;font-size:1.02rem;line-height:1.45;color:var(--ink)}
+.card p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{font-size:.8rem;color:#7a8098;display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.22rem .7rem;
+  font-size:.78rem;color:var(--brand-deep);cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);background:var(--brand-soft)}
+.mini-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;padding:.6rem .95rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.94rem;background:#fff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(74,95,181,.18)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .9rem;
+  font-size:.85rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;padding:1.2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Split text block */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover}
+.split h2{font-size:clamp(1.3rem,1.4vw + .85rem,1.8rem);color:var(--brand-deep);margin:.3rem 0 .8rem;line-height:1.35}
+.split p{color:var(--ink-soft);margin:0 0 .9rem}
+.split ul{margin:0;padding-left:1.1rem;color:var(--ink-soft)}
+.split li{margin-bottom:.35rem}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);display:grid;gap:1.3rem}
+.timeline-item{position:relative;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.95rem 1.1rem;box-shadow:var(--shadow)}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.95rem;top:1.2rem;width:.75rem;height:.75rem;
+  border-radius:50%;background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--accent-soft);
+}
+.timeline-item h3{margin:0 0 .3rem;font-size:1rem;color:var(--brand-deep)}
+.timeline-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.timeline-item .year{font-size:.78rem;font-weight:700;color:var(--accent)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.9rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--brand);transition:.2s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* Comments */
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
+.tab{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;
+  font-size:.88rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.tab.active{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff}
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.05rem;box-shadow:var(--shadow);display:grid;gap:.5rem}
+.comment-head{display:flex;align-items:center;gap:.6rem}
+.avatar{width:2.2rem;height:2.2rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-weight:700;font-size:.85rem;flex:0 0 auto}
+.comment-head b{font-size:.92rem}
+.comment-head span{font-size:.78rem;color:#7a8098}
+.comment p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.comment-actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--brand-deep);color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow-lg);z-index:120;transition:transform .32s ease;opacity:.98;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* Footer */
+.site-footer{background:#232842;color:#c8cde3;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.5px}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem;color:#aeb5d2}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.88rem}
+.site-footer a{color:#c8cde3}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.13);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#98a0bf;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:100;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;
+  box-shadow:var(--shadow);cursor:pointer;opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* Modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(23,28,50,.55);display:none;place-items:center;z-index:130;padding:1rem;
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:560px;width:100%;padding:1.4rem 1.5rem;
+  box-shadow:var(--shadow-lg);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:.2rem 0 .6rem;color:var(--brand-deep)}
+.modal p{font-size:.92rem;color:var(--ink-soft)}
+.modal textarea{
+  width:100%;min-height:120px;border:1px solid var(--line);border-radius:12px;padding:.75rem;
+  font-family:inherit;font-size:.92rem;resize:vertical;margin:.5rem 0 .9rem;color:var(--ink);
+}
+.modal textarea:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(74,95,181,.16)}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.6rem 4vw .9rem;display:none;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.6rem .5rem}
+  .split{grid-template-columns:1fr}
+  .split .split-figure{order:-1}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <div class="logo">老攻同人毁童年</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#phenomenon">现象观察</a></li>
+        <li><a href="#works">作品盘点</a></li>
+        <li><a href="#timeline">发展脉络</a></li>
+        <li><a href="#debate">争议边界</a></li>
+        <li><a href="#guide">创作指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#voices">读者声音</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">童年IP同人二创观察</span>
+        <h1 id="hero-title">老攻同人毁童年：一场<em>童年IP的二创狂欢</em></h1>
+        <p class="lead">当熟悉的童年角色被重新写进另一套情感叙事，读者一边喊“毁童年”，一边忍不住点开下一章。本专题聚焦老攻同人毁童年这一创作路径，梳理它为何流行、代表作有哪些、争议落在哪里，以及创作者该如何把握尺度。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看作品盘点</a>
+          <a class="btn btn-ghost" href="#guide">进入创作指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>7 类</b><span>常见童年IP改编方向</span></div>
+          <div class="stat"><b>3 层</b><span>争议分级参考框架</span></div>
+          <div class="stat"><b>16 问</b><span>创作者与读者关注点</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1000&q=70" alt="摊开的旧书与笔记本，象征童年IP被重新书写的同人创作场景" loading="eager" width="1000" height="750">
+        <figcaption>童年记忆被重新翻开，也成为同人创作者最熟悉的素材库。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 现象观察 -->
+  <section id="phenomenon">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">现象观察</span>
+        <h2>为什么“老攻同人毁童年”总能引发讨论</h2>
+        <p>童年IP自带强记忆点，角色关系一旦被重组，读者立刻产生“熟悉又陌生”的错位感。这种错位正是老攻同人毁童年现象得以持续发酵的心理基础，也解释了它为何在讨论区高频出现。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=70" alt="书架上的旧书与明亮光线，对应童年作品被反复阅读的记忆" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">记忆错位</span>
+            <h3>熟悉角色 + 陌生关系</h3>
+            <p>读者对童年角色的性格、台词、关系有先验认知，一旦同人给出完全不同的情感走向，认知落差直接转化为讨论热度。这种落差并非缺陷，而是老攻同人毁童年最核心的传播引擎。</p>
+            <div class="card-meta"><span>现象解读</span><button class="mini-btn like-btn" data-count="128">👍 128</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=70" alt="桌上钢笔与纸张，表现同人作者伏案写作的日常" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">创作成本</span>
+            <h3>低门槛与高共鸣并存</h3>
+            <p>童年IP的设定无需重新铺陈，作者直接把角色放进新的关系结构即可起笔，入门门槛低；而角色本身积累的观众基础，又让作品天然具备共鸣。于是“老攻同人毁童年”成为新人作者试水的热门题材。</p>
+            <div class="card-meta"><span>创作生态</span><button class="mini-btn like-btn" data-count="96">👍 96</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="几位读者围坐交流讨论，对应同人圈层评论区互动" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">圈层互动</span>
+            <h3>评论区比正文更热闹</h3>
+            <p>“毁童年”三个字自带情绪弹窗，读者往往先在评论区表态，再决定是否阅读。围绕角色是否被写崩、感情线是否合理、设定是否越界，讨论区形成二次内容，反过来推高作品曝光。</p>
+            <div class="card-meta"><span>社区文化</span><button class="mini-btn like-btn" data-count="152">👍 152</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品盘点 -->
+  <section id="works" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">作品盘点</span>
+        <h2>老攻同人毁童年代表作品与题材方向</h2>
+        <p>下面按题材方向整理一批被反复讨论的老攻同人毁童年作品，均为虚构示例，用于呈现该题材的结构特征与阅读体验。可使用搜索框与标签进行筛选。</p>
+      </div>
+      <div class="filter-bar">
+        <input type="search" id="workSearch" placeholder="搜索作品名、角色或关键词…" aria-label="搜索作品">
+        <div class="chips" id="workChips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="校园">校园</button>
+          <button class="chip" data-tag="奇幻">奇幻</button>
+          <button class="chip" data-tag="悬疑">悬疑</button>
+          <button class="chip" data-tag="日常">日常</button>
+          <button class="chip" data-tag="成长">成长</button>
+        </div>
+      </div>
+      <div class="grid grid-3" id="workGrid">
+        <article class="card" data-tag="校园" data-key="白驹过隙 校服 少年 重逢">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=70" alt="教室课桌与黑板，对应校园题材童年IP同人作品场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">校园</span>
+            <h3>《白驹过隙》</h3>
+            <p>把童年动画里的两个竞争对手放进同一间教室，用一场迟到了十年的重逢，重新解释他们当年的别扭与胜负欲。作品以克制笔法处理关系变化，被读者认为是“毁童年里最不毁”的一类。</p>
+            <div class="card-meta"><span>虚构示例 · 校园</span><button class="mini-btn like-btn" data-count="214">👍 214</button></div>
+          </div>
+        </article>
+        <article class="card" data-tag="奇幻" data-key="星轨 守护者 冒险 法阵">
+          <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=800&q=70" alt="夜空与星光图案，对应奇幻题材童年IP同人作品的宇宙设定" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">奇幻</span>
+            <h3>《星轨守夜人》</h3>
+            <p>沿用童年奇幻IP的世界观骨架，把原来的同伴写成彼此最深的执念。作者用“星轨”隐喻关系周期，让命运感压过剧情反转，是奇幻方向里讨论度最高的一篇。</p>
+            <div class="card-meta"><span>虚构示例 · 奇幻</span><button class="mini-btn like-btn" data-count="187">👍 187</button></div>
+          </div>
+        </article>
+        <article class="card" data-tag="悬疑" data-key="旧影院 放映机 谜案 童年">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=70" alt="昏暗光线下的一摞旧书，对应悬疑题材童年IP同人作品氛围" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">悬疑</span>
+            <h3>《旧影院第柒号》</h3>
+            <p>把童年放映类IP改造成密室推理结构，两位主角在寻找失踪胶片的过程中逐步揭开彼此隐瞒的过往。评论里最常见的一句话是“看了三个小时还没缓过来”。</p>
+            <div class="card-meta"><span>虚构示例 · 悬疑</span><button class="mini-btn like-btn" data-count="163">👍 163</button></div>
+          </div>
+        </article>
+        <article class="card" data-tag="日常" data-key="巷口 糖水铺 烟火 慢生活">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="温暖桌面上的一杯饮品与笔记本，对应日常题材同人作品" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">日常</span>
+            <h3>《巷口糖水铺》</h3>
+            <p>没有宏大叙事，只写两位童年角色在旧城巷口合伙开店的一年四季。把老攻同人毁童年拍平成生活流，反而让读者觉得角色终于得到了安稳，是争议最小、收藏率最高的一类。</p>
+            <div class="card-meta"><span>虚构示例 · 日常</span><button class="mini-btn like-btn" data-count="141">👍 141</button></div>
+          </div>
+        </article>
+        <article class="card" data-tag="成长" data-key="长夏 毕业 告别 少年感">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="山间远眺的旅人剪影，对应成长题材童年IP同人作品的远行主题" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">成长</span>
+            <h3>《长夏未尽》</h3>
+            <p>以“最后一个暑假”为时间锚点，让童年伙伴在分别前把没说出口的话讲完。作品没有强行圆满，但把成长的重量写得足够诚恳，被不少读者称为“成年人的童年补完计划”。</p>
+            <div class="card-meta"><span>虚构示例 · 成长</span><button class="mini-btn like-btn" data-count="176">👍 176</button></div>
+          </div>
+        </article>
+        <article class="card" data-tag="奇幻" data-key="纸船 河岸 传说 温柔">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="图书馆长廊与书架，对应奇幻题材童年角色同人故事的藏书意象" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">奇幻</span>
+            <h3>《纸船渡河》</h3>
+            <p>把童年童话里的“过河”母题重新写成双向奔赴。作者用大量细节描写渡口的雾、灯与船，让原本简单的角色关系长出复杂纹理，也被视为老攻同人毁童年里文风最柔软的一篇。</p>
+            <div class="card-meta"><span>虚构示例 · 奇幻</span><button class="mini-btn like-btn" data-count="132">👍 132</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的作品，试试更换关键词或标签。</p>
+    </div>
+  </section>
+
+  <!-- 发展脉络 -->
+  <section id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">发展脉络</span>
+        <h2>老攻同人毁童年如何一步步进入主流视野</h2>
+        <p>从早期零散的同人短篇，到形成稳定的发布与讨论生态，这一题材的流行经历了几个阶段。理解脉络，有助于判断它的未来走向与创作空间。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="year">早期阶段</span>
+          <h3>零散试水与口碑积累</h3>
+          <p>最初的老攻同人毁童年作品多发表在小型论坛与个人博客，篇幅短、更新不稳定，但读者反馈极快。作者依靠“毁童年”标签迅速获得识别度，形成了初步的圈层记忆。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="year">扩散阶段</span>
+          <h3>标签化传播与读者自组织</h3>
+          <p>当平台开始支持标签与推荐，作品被按题材聚合，读者可以按童年IP、关系类型、篇幅逐层筛选。围绕“是否毁童年”“毁得值不值”的评价体系逐渐成型，评论区成为新的内容现场。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="year">分化阶段</span>
+          <h3>温和派与激进化并存</h3>
+          <p>一部分作者转向生活流、成长流的温和表达，强调角色内核的一致性；另一部分作者则追求强冲突与强情节。两条路径让老攻同人毁童年的受众结构明显分层，也让创作边界讨论变得更加必要。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="year">当下阶段</span>
+          <h3>向创作规范与分级表达靠拢</h3>
+          <p>随着读者对角色尊重的期待提升，越来越多作品在简介中主动标注设定改动范围、年龄分级与内容提示。规范化的创作说明，正在成为老攻同人毁童年题材走向长期发展的关键一步。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 争议边界 -->
+  <section id="debate" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">争议边界</span>
+        <h2>“毁童年”到底毁在哪里</h2>
+        <p>读者对老攻同人毁童年的反感，通常不是针对题材本身，而是针对处理方式。把争议拆开看，会发现分歧主要落在三个层面：角色内核、情感逻辑与传播边界。</p>
+        <ul>
+          <li><b>角色内核</b>：如果角色的核心动机被完全替换，只剩名字和外形，读者会认为这是“借壳”，而非二创。</li>
+          <li><b>情感逻辑</b>：关系变化缺少铺垫时，容易被读成强行配对；有足够动机支撑的版本，接受度明显更高。</li>
+          <li><b>传播边界</b>：在面向未成年读者的公共场景中未做分级提示，是引发举报与争议的高频原因。</li>
+        </ul>
+        <p>把这三层分清，创作者就能判断自己的作品处在“被欣赏的改编”还是“被反感的挪用”之间。真正成熟的老攻同人毁童年作品，往往在改动之上保留了角色最不能被拿走的那部分。</p>
+      </div>
+      <figure class="split-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=900&q=70" alt="堆叠的书籍与阅读灯，象征同人创作中需要面对的设定与边界讨论" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 创作指南 -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">创作指南</span>
+        <h2>想把“毁童年”写成好作品的五个步骤</h2>
+        <p>老攻同人毁童年并非只能靠冲击力取胜。以下五个步骤，是许多成熟作者在实际创作中反复使用的通用方法，既适用于短篇，也适用于长篇连载。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="整理好的手写笔记与便签，对应同人创作前的设定梳理" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">步骤一</span>
+            <h3>先定内核，再动关系</h3>
+            <p>把角色的核心性格与动机提取成三句话，写在正文之前。后续所有关系变化都必须能回溯到这三句话，这样即使情感走向彻底翻转，读者依然认得出这是原来那个人。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=70" alt="摊开的档案与文件，对应同人作品的情节线索整理" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">步骤二</span>
+            <h3>给情感变化留出证据</h3>
+            <p>每一段关系推进，都应至少有一个可被复述的事件作为证据。读者不一定要求长篇铺垫，但需要能指认“他们是在这里改变的”。这是避免被读成强行配对的关键。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=800&q=70" alt="会议桌上讨论中的团队，对应同人创作者与读者沟通反馈" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">步骤三</span>
+            <h3>在简介里写清改动范围</h3>
+            <p>明确标注设定改动、年龄分级与可能出现的内容，让读者在进入前完成选择。清晰的老攻同人毁童年创作说明，既是尊重读者，也是在保护作品不被误读。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="整齐排列的书籍书脊，对应长篇同人作品的章节结构规划" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">步骤四</span>
+            <h3>用情绪节奏替代信息轰炸</h3>
+            <p>童年IP自带大量信息，创作者不必把设定一次性倒出。把设定拆散到具体场景里，让读者随角色一起回忆，比成段说明更能维持阅读体验，也能减少“设定党”与“故事党”的对立。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=70" alt="台灯下写字的笔与纸，对应同人创作完成后的修订环节" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">步骤五</span>
+            <h3>回读一遍“童年视角”</h3>
+            <p>完稿后用一个问题自检：如果以当年看懂这部作品的那个年纪重读，是否还能接受。这一问并不能替代所有评判，但足以挡掉大多数无必要的越界表达。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="翻开的书页与手写批注，对应同人作品发布后的读者反馈回应" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">延伸</span>
+            <h3>建立可持续的反馈机制</h3>
+            <p>把读者反馈拆成“可采纳的建议”和“情绪表达”两类，前者用于修订，后者用于判断受众范围。长期坚持，老攻同人毁童年的创作者会逐渐形成自己稳定的读者群与表达风格。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于老攻同人毁童年的常见问题</h2>
+        <p>以下问题来自读者与创作者的集中提问，点击标题可展开查看回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">老攻同人毁童年是否等于恶意改编？</button>
+          <div class="faq-a"><p>不等同。多数创作者的目的并非否定原作，而是借熟悉角色探索新的情感可能。判断是否“恶意”，主要看角色核心设定是否被刻意贬损、是否带有明显攻击性表述，以及是否在公共场景做了不当传播。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有看过原作的人能读懂这类同人吗？</button>
+          <div class="faq-a"><p>可以，但阅读体验会有差别。优秀的老攻同人毁童年作品通常会在情节中自然带入必要设定，让新读者也能跟上；不过原作的记忆点带来的情绪加成，仍然是该题材最独特的阅读乐趣。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">创作者如何避免被卷入争议？</button>
+          <div class="faq-a"><p>最有效的做法是提前标注改动范围与年龄分级，避免在面向全年龄的公共渠道无提示分发；同时在正文中为关系变化提供动机支撑。明确说明与克制的传播方式，可以挡掉大部分误解。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">童年IP的官方会如何回应同人二创？</button>
+          <div class="faq-a"><p>不同版权方的态度差异较大，多数情况下更关注是否涉及商业使用与形象贬损。创作者应遵守所在平台的规则与版权方的公开说明，非商业、标注清晰的同人创作通常有更大的表达空间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这个题材还值得新人创作吗？</button>
+          <div class="faq-a"><p>值得，但方向正在变化。单纯依靠猎奇设定的作品很难获得长期关注，反而是在角色逻辑、情绪层次上做扎实的作品更容易积累读者。把老攻同人毁童年当成一个可以认真书写的题材，而不是一个标签，是更稳妥的起点。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 读者声音 -->
+  <section id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">读者声音</span>
+        <h2>评论区里的老攻同人毁童年</h2>
+        <p>以下评论为虚构示例，呈现读者在阅读该题材时的典型反应。点击标签可切换不同立场的声音，点赞与收藏会即时反馈。</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="评论立场筛选">
+        <button class="tab active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="tab" data-filter="支持" role="tab" aria-selected="false">支持</button>
+        <button class="tab" data-filter="中立" role="tab" aria-selected="false">中立</button>
+        <button class="tab" data-filter="质疑" role="tab" aria-selected="false">质疑</button>
+      </div>
+      <div class="grid grid-2" id="commentList" style="margin-bottom:1.2rem">
+        <article class="comment" data-type="支持">
+          <div class="comment-head">
+            <div class="avatar">阿</div>
+            <div><b>阿墨不熬夜</b><br><span>支持 · 阅读 6 年</span></div>
+          </div>
+          <p>只要角色动机立得住，我完全不介意关系被重写。老攻同人毁童年对我来说更像一次重新认识童年角色的机会，前提是别把人物写成一个只剩名字的空壳。</p>
+          <div class="comment-actions">
+            <button class="mini-btn like-btn" data-count="58">👍 58</button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="comment" data-type="中立">
+          <div class="comment-head">
+            <div class="avatar">青</div>
+            <div><b>青柠走格子</b><br><span>中立 · 阅读 3 年</span></div>
+          </div>
+          <p>我会先看简介里的提示，能接受再点进去。真正让我反感的不是题材，而是没有分级就随手转发到公共群，结果把讨论引向了和作品无关的方向。</p>
+          <div class="comment-actions">
+            <button class="mini-btn like-btn" data-count="41">👍 41</button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="comment" data-type="质疑">
+          <div class="comment-head">
+            <div class="avatar">石</div>
+            <div><b>石桥旧影</b><br><span>质疑 · 阅读 5 年</span></div>
+          </div>
+          <p>对于某些童年IP，角色承载的是一代人的集体记忆。改编可以，但至少要保留人物最基本的善意与勇气，否则“毁童年”三个字就不再是调侃，而是实实在在的消耗。</p>
+          <div class="comment-actions">
+            <button class="mini-btn like-btn" data-count="73">👍 73</button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="comment" data-type="支持">
+          <div class="comment-head">
+            <div class="avatar">南</div>
+            <div><b>南岸收信人</b><br><span>支持 · 阅读 4 年</span></div>
+          </div>
+          <p>生活流版本的老攻同人毁童年其实特别治愈。没有大起大落，就是两个人把日子过得踏实，反而让我觉得当年那些遗憾终于有了一个温和的交代。</p>
+          <div class="comment-actions">
+            <button class="mini-btn like-btn" data-count="64">👍 64</button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="comment" data-type="中立">
+          <div class="comment-head">
+            <div class="avatar">可</div>
+            <div><b>可乐不加冰</b><br><span>中立 · 阅读 2 年</span></div>
+          </div>
+          <p>我觉得讨论重点应该放在“怎么写得好”，而不是“该不该写”。同样是童年IP改编，有的作品能让人重新喜欢上角色，有的只留下尴尬，差别全在作者的功力。</p>
+          <div class="comment-actions">
+            <button class="mini-btn like-btn" data-count="37">👍 37</button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="comment" data-type="质疑">
+          <div class="comment-head">
+            <div class="avatar">旧</div>
+            <div><b>旧事无人记</b><br><span>质疑 · 阅读 7 年</span></div>
+          </div>
+          <p>有些作品为了制造反差，把原本的少年气写成了执拗和偏执，读者还得靠“这是同人”自我说服。希望创作者在追求冲击力的时候，也想想角色的初衷。</p>
+          <div class="comment-actions">
+            <button class="mini-btn like-btn" data-count="49">👍 49</button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <div class="hero-actions">
+        <button class="btn btn-ghost" id="openSubmit">投稿入口</button>
+        <button class="btn btn-ghost" id="openReport">反馈与举报</button>
+        <button class="btn btn-primary" id="shareBtn">分享本专题</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>老攻同人毁童年</h4>
+        <p>围绕童年IP同人二创的观察栏目，持续整理老攻同人毁童年相关作品、争议与创作方法，帮助读者与创作者更清楚地理解这一题材。</p>
+        <p>内容以观察与讨论为主，所有作品信息均为示例性描述，请以实际发布平台说明为准。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#phenomenon">现象观察</a></li>
+          <li><a href="#works">作品盘点</a></li>
+          <li><a href="#timeline">发展脉络</a></li>
+          <li><a href="#debate">争议边界</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>创作支持</h4>
+        <ul>
+          <li><a href="#guide">创作五步法</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#voices">读者声音</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>阅读提示</h4>
+        <p>部分同人作品涉及角色关系的较大改动，建议阅读前查看简介中的设定说明与年龄分级，理性讨论、尊重创作者与读者的表达。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 老攻同人毁童年编辑部 · 本页为关键词主题展示页</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <textarea id="modalInput" placeholder="在这里填写内容…" aria-label="填写内容"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel">取消</button>
+      <button class="btn btn-primary" id="modalConfirm">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  const $ = (s, el=document) => el.querySelector(s);
+  const $$ = (s, el=document) => Array.from(el.querySelectorAll(s));
+
+  /* Toast */
+  const toast = $('#toast');
+  let toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 2000);
+  }
+
+  /* 移动端导航折叠 */
+  const navToggle = $('#navToggle');
+  const mainNav = $('#mainNav');
+  navToggle.addEventListener('click', () => {
+    const open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(open));
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  $$('#mainNav a').forEach(a => a.addEventListener('click', () => {
+    mainNav.classList.remove('open');
+    navToggle.setAttribute('aria-expanded','false');
+    navToggle.textContent = '菜单 ☰';
+  }));
+
+  /* 点赞 */
+  $$('.like-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const base = Number(btn.dataset.count || 0);
+      const liked = btn.classList.toggle('active');
+      const now = liked ? base + 1 : base;
+      btn.textContent = '👍 ' + now;
+      if (liked) showToast('已点赞，感谢支持');
+    });
+  });
+
+  /* 收藏状态切换 */
+  $$('.fav-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const on = btn.classList.toggle('active');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text){
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text).then(() => true).catch(() => false);
+    }
+    const ta = document.createElement('textarea');
+    ta.value = text; document.body.appendChild(ta); ta.select();
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch(e){}
+    document.body.removeChild(ta);
+    return Promise.resolve(ok);
+  }
+  $$('.copy-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      copyText(location.href).then(ok => showToast(ok ? '链接已复制到剪贴板' : '复制失败，请手动复制'));
+    });
+  });
+
+  /* 分享 */
+  $('#shareBtn').addEventListener('click', () => {
+    const data = { title: document.title, text: '老攻同人毁童年专题：童年IP同人二创观察', url: location.href };
+    if (navigator.share) {
+      navigator.share(data).then(() => showToast('已分享')).catch(() => showToast('分享已取消'));
+    } else {
+      copyText(location.href).then(ok => showToast(ok ? '已复制分享链接' : '请手动复制分享链接'));
+    }
+  });
+
+  /* 作品搜索 + 标签筛选 */
+  const workSearch = $('#workSearch');
+  const workChips = $$('#workChips .chip');
+  const workCards = $$('#workGrid .card');
+  const emptyTip = $('#emptyTip');
+  let activeTag = 'all';
+
+  function applyWorkFilter(){
+    const q = (workSearch.value || '').trim().toLowerCase();
+    let visible = 0;
+    workCards.forEach(card => {
+      const tagOk = activeTag === 'all' || card.dataset.tag === activeTag;
+      const key = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      const qOk = !q || key.includes(q);
+      const show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  workChips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      workChips.forEach(c => c.classList.remove('active'));
+      chip.classList.add('active');
+      activeTag = chip.dataset.tag;
+      applyWorkFilter();
+    });
+  });
+  workSearch.addEventListener('input', applyWorkFilter);
+
+  /* FAQ 展开折叠 */
+  $$('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.parentElement;
+      const open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(open));
+    });
+  });
+
+  /* 评论立场筛选 */
+  const tabs = $$('.tab');
+  const comments = $$('#commentList .comment');
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      const type = tab.dataset.filter;
+      comments.forEach(c => {
+        c.style.display = (type === 'all' || c.dataset.type === type) ? '' : 'none';
+      });
+    });
+  });
+
+  /* 弹窗：投稿 / 反馈 */
+  const backdrop = $('#modalBackdrop');
+  const modalTitle = $('#modalTitle');
+  const modalText = $('#modalText');
+  const modalInput = $('#modalInput');
+  const modalConfirm = $('#modalConfirm');
+  let modalMode = 'submit';
+
+  function openModal(mode){
+    modalMode = mode;
+    if (mode === 'submit') {
+      modalTitle.textContent = '投稿入口';
+      modalText.textContent = '欢迎提交与老攻同人毁童年相关的作品介绍、创作经验或观察线索。请填写作品名称与简要说明。';
+      modalInput.placeholder = '例如：作品名 + 一句话简介 + 你想分享的理由';
+      modalConfirm.textContent = '提交投稿';
+    } else {
+      modalTitle.textContent = '反馈与举报';
+      modalText.textContent = '如发现内容不实、设定描述有误或存在不当传播，请描述具体问题，我们会核对后处理。';
+      modalInput.placeholder = '请描述具体问题，例如：某处设定说明与实际作品不符';
+      modalConfirm.textContent = '提交反馈';
+    }
+    modalInput.value = '';
+    backdrop.classList.add('show');
+    modalInput.focus();
+  }
+  function closeModal(){ backdrop.classList.remove('show'); }
+
+  $('#openSubmit').addEventListener('click', () => openModal('submit'));
+  $('#openReport').addEventListener('click', () => openModal('report'));
+  $('#modalCancel').addEventListener('click', closeModal);
+  backdrop.addEventListener('click', e => { if (e.target === backdrop) closeModal(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+  modalConfirm.addEventListener('click', () => {
+    const val = modalInput.value.trim();
+    if (!val) { showToast('请先填写内容'); modalInput.focus(); return; }
+    closeModal();
+    showToast(modalMode === 'submit' ? '投稿已提交，感谢参与' : '反馈已收到，我们会尽快核对');
+  });
+
+  /* 回到顶部 */
+  const toTop = $('#toTop');
+  window.addEventListener('scroll', () => {
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+})();
+</script>
+</body>
+</html>
