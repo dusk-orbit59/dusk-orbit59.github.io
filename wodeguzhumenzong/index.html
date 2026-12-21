@@ -1,0 +1,897 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的雇主们 总攻_我的雇主们总攻是谁_我的雇主们总攻人物解析</title>
+<meta name="description" content="我的雇主们总攻人物专题：梳理我的雇主们总攻的身份线索、性格设定、名场面与粉丝讨论，附角色档案、作品时间线与常见问题解答。">
+<meta name="keywords" content="我的雇主们,总攻,我的雇主们总攻,角色解析,人物档案">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3c4de0;
+  --brand-dark:#2732a6;
+  --brand-soft:#e8ebff;
+  --ink:#181c2e;
+  --ink-2:#4a5169;
+  --line:#dfe3f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --accent:#f2714d;
+  --accent-soft:#fff0ea;
+  --ok:#1f9d6b;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(24,28,46,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.logo{font-size:1.3rem;font-weight:800;letter-spacing:.5px;color:var(--ink);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:4px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.logo span{color:var(--brand-dark)}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .8rem;font-size:.95rem;color:var(--brand-dark);cursor:pointer;font-weight:600;
+}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-weight:600;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand-dark)}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 78% -10%,rgba(242,113,77,.18),transparent 60%),
+    radial-gradient(700px 420px at 5% 10%,rgba(60,77,224,.20),transparent 60%),
+    linear-gradient(160deg,#eef0ff 0%,#f7f8fd 55%,#fff 100%);
+  padding:3.6rem 0 3.2rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#b8441f;border:1px solid #f9cdbd;
+  padding:.25rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.4px;
+}
+h1{font-size:clamp(1.85rem,4.2vw,2.9rem);line-height:1.28;margin:.9rem 0 .8rem;font-weight:800;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:1.03rem;color:var(--ink-2);margin:0 0 1.4rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.96rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(60,77,224,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:1.1rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.3}
+.hero-stats div span{font-size:.84rem;color:var(--ink-2)}
+.hero-art{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-art figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1rem 1.1rem;
+  background:linear-gradient(to top,rgba(24,28,46,.82),rgba(24,28,46,0));
+  color:#fff;font-size:.88rem;
+}
+
+/* Section base */
+section{padding:3.4rem 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,2rem);margin:0 0 .6rem;font-weight:800;letter-spacing:-.3px}
+.section-head p{margin:0;color:var(--ink-2);font-size:.99rem}
+.tagline{display:inline-block;font-size:.8rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);padding:.2rem .7rem;border-radius:8px;margin-bottom:.6rem}
+
+/* About / profile */
+.profile{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.profile-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)}
+.profile-card h3{margin:.1rem 0 .8rem;font-size:1.15rem}
+.dl{display:grid;grid-template-columns:auto 1fr;gap:.45rem 1rem;margin:0;font-size:.94rem}
+.dl dt{color:var(--ink-2);font-weight:600}
+.dl dd{margin:0}
+.prose p{margin:.85rem 0;color:var(--ink-2)}
+.prose strong{color:var(--ink)}
+
+/* Filter & cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem}
+.search-box input{border:0;outline:0;padding:.35rem .6rem;font-size:.92rem;width:14rem;background:transparent;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .9rem;cursor:pointer;font-size:.86rem;font-weight:700}
+.search-hint{font-size:.85rem;color:var(--ink-2);margin:-.8rem 0 1.2rem;min-height:1.3rem}
+
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c7cdf5}
+.card-media{position:relative;overflow:hidden}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(24,28,46,.82);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:8px;letter-spacing:.3px;
+}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1;gap:.55rem}
+.card-body h3{margin:0;font-size:1.08rem;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card-meta{font-size:.8rem;color:#7a8199}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:10px;
+  padding:.34rem .7rem;font-size:.85rem;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:var(--accent-soft);border-color:#f9c3b0;color:#b8441f}
+.fav-btn.saved{background:var(--brand-soft);border-color:#b9c0f7;color:var(--brand-dark)}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* Timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none;border-left:2px solid #d7dcf3}
+.timeline li{position:relative;padding:0 0 1.8rem 1.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.68rem;top:.45rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 4px #eef0ff;
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.05rem}
+.timeline .tl-year{font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:.5px}
+.timeline p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* Highlights grid */
+.highlight-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.highlight{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;transition:box-shadow .2s,border-color .2s;
+}
+.highlight:hover{border-color:#c7cdf5;box-shadow:var(--shadow)}
+.highlight .num{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-weight:800;
+  background:linear-gradient(135deg,var(--brand),#6a78f4);color:#fff;font-size:1.05rem;
+}
+.highlight h3{margin:.15rem 0 .45rem;font-size:1.06rem}
+.highlight p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* Quote / interaction panel */
+.quote-panel{
+  background:linear-gradient(150deg,#20274d,#2c3573);
+  color:#e9ecff;border-radius:22px;padding:2.2rem 1.8rem;position:relative;overflow:hidden;
+}
+.quote-panel::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;
+  background:radial-gradient(circle,rgba(242,113,77,.35),transparent 65%);
+}
+.quote-panel blockquote{margin:0 0 1.4rem;font-size:clamp(1.05rem,2.1vw,1.35rem);line-height:1.7;font-weight:600;position:relative;z-index:1}
+.quote-panel cite{display:block;margin-top:.8rem;font-size:.88rem;color:#b9c1f0;font-style:normal}
+.click-actions{display:flex;flex-wrap:wrap;gap:.7rem;position:relative;z-index:1}
+.action-btn{
+  border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#fff;
+  border-radius:12px;padding:.6rem 1.05rem;font-size:.9rem;font-weight:600;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.45rem;transition:background .2s,transform .18s;
+}
+.action-btn:hover{background:rgba(255,255,255,.18);transform:translateY(-2px)}
+.action-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details.faq[open]{border-color:#c7cdf5;box-shadow:var(--shadow)}
+details.faq summary{
+  cursor:pointer;font-weight:700;font-size:1rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand);line-height:1;transition:transform .2s}
+details.faq[open] summary::after{transform:rotate(45deg)}
+details.faq p{margin:.7rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* Comments */
+.comment-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.comment-item{display:flex;gap:.8rem;padding:.8rem 0;border-bottom:1px dashed var(--line)}
+.comment-item:last-child{border-bottom:0}
+.avatar{width:40px;height:40px;border-radius:50%;flex:0 0 40px;background:linear-gradient(135deg,var(--brand-soft),#cfd5ff);display:grid;place-items:center;font-weight:800;color:var(--brand-dark);font-size:.9rem}
+.comment-item b{font-size:.92rem}
+.comment-item time{font-size:.78rem;color:#8b92a8;margin-left:.5rem}
+.comment-item p{margin:.25rem 0 0;font-size:.92rem;color:var(--ink-2)}
+.comment-more{margin-top:1rem;display:none}
+.comment-more.open{display:block}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c2246;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;box-shadow:0 10px 26px rgba(24,28,46,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.1rem;font-weight:800;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-soft)}
+
+/* Footer */
+.site-footer{background:#171c33;color:#c3c9e0;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;padding-bottom:1.8rem;border-bottom:1px solid rgba(255,255,255,.12)}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem;color:#aab1c9}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#c3c9e0;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{padding-top:1.1rem;font-size:.82rem;color:#8e95b0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-art{order:-1}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .profile{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.2rem}
+  .main-nav a{padding:.7rem .8rem}
+  .search-box{width:100%;margin-left:0}
+  .search-box input{width:100%;flex:1}
+  .card-grid{grid-template-columns:1fr}
+  .highlight-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .hero{padding:2.4rem 0}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"我的雇主们 总攻",
+  "url":"https://www.example.com/wo-de-gu-zhu-men-zong-gong/",
+  "description":"我的雇主们总攻人物专题，梳理我的雇主们总攻的身份线索、性格设定、名场面与粉丝讨论。",
+  "inLanguage":"zh-CN",
+  "hasPart":{
+    "@type":"Article",
+    "headline":"我的雇主们 总攻人物解析与档案",
+    "datePublished":"2026-12-03",
+    "author":{"@type":"Organization","name":"我的雇主们 总攻专题组"}
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="我的雇主们 总攻 首页"><span class="dot" aria-hidden="true"></span>我的雇主们 <span>总攻</span></a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false">☰ 栏目</button>
+    <nav class="main-nav" id="mainNav" aria-label="页面导航">
+      <ul>
+        <li><a href="#profile" class="active">总攻档案</a></li>
+        <li><a href="#scenes" class="active">名场面</a></li>
+        <li><a href="#timeline">时间线</a></li>
+        <li><a href="#highlights">看点解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#talk">粉丝说</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">人物专题 · 2026 冬季更新</span>
+        <h1 id="heroTitle">我的雇主们<em>总攻</em>：把一件事做到极致的角色档案</h1>
+        <p class="lead">在《我的雇主们》的群像里，总攻这一身份并不只是设定标签，而是一套贯穿行动、判断与情绪管理的完整逻辑。本篇从身份线索、性格底色、关键名场面到粉丝讨论，逐层拆解我的雇主们总攻为何被反复提及。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#scenes">查看名场面</a>
+          <a class="btn btn-ghost" href="#profile">先读总攻档案</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>关键剧情节点</span></div>
+          <div><strong>6</strong><span>经典名场面</span></div>
+          <div><strong>3</strong><span>设定线索维度</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1000&q=80" alt="我的雇主们总攻人物专题主视觉：夜色中的办公楼灯光与团队剪影" loading="lazy">
+        <figcaption>我的雇主们总攻专题主视觉 · 以群像关系为线索整理角色档案</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Profile -->
+  <section id="profile" aria-labelledby="profileTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">01 / 总攻档案</span>
+        <h2 id="profileTitle">我的雇主们总攻是谁：从身份线索到性格底色</h2>
+        <p>“总攻”在《我的雇主们》的讨论语境中，指向一种始终掌握节奏、承担决断的核心位置。要理解我的雇主们总攻，需要同时读懂外在身份与内在逻辑两层。</p>
+      </div>
+      <div class="profile">
+        <div class="profile-card">
+          <h3>基础档案</h3>
+          <dl class="dl">
+            <dt>关键词</dt><dd>我的雇主们 总攻</dd>
+            <dt>身份定位</dt><dd>群像关系中的节奏掌控者</dd>
+            <dt>行事风格</dt><dd>先定目标，再拆解路径</dd>
+            <dt>情绪特征</dt><dd>稳定、克制、少解释多行动</dd>
+            <dt>关系网络</dt><dd>与多位雇主形成互相托付的依赖链</dd>
+            <dt>讨论热度</dt><dd>长期居于话题前列，2026 年冬季再度上涨</dd>
+          </dl>
+        </div>
+        <div class="prose">
+          <p>把<strong>我的雇主们总攻</strong>单独拎出来看，会发现其最鲜明的特征并非锋芒，而是稳定。面对多线并行的委托与突发变化，我的雇主们总攻习惯先把信息压缩成两三条清晰判断，再决定谁在什么时候出场。这种处理方式让周围人愿意把关键事项交到其手里。</p>
+          <p>在《我的雇主们》的群像结构里，“雇主”常被误读为单纯的上下级关系，而我的雇主们总攻恰恰是让这种关系变得更平等的那一环：他既不越界替别人做决定，也不在关键时刻退场。正因如此，关于我的雇主们总攻的讨论总会从“谁更强”转向“谁让局面更稳”。</p>
+          <p>性格底色上，我的雇主们总攻呈现三层结构：表层是克制礼貌的应对，中层是近乎冷静的成本计算，底层则是对承诺的极度看重。三层叠在一起，才形成观众熟悉的那种“话不多但让人安心”的气质。很多人最初因为外形注意到我的雇主们总攻，最后留下的理由却是其处理麻烦时的耐心与条理。</p>
+          <p>需要说明的是，我的雇主们总攻并不是无死角的人设。他会在信息不足时显得过于谨慎，也会因为不愿把压力转移给他人而独自承担过多。这些不完美的细节，反而是我的雇主们总攻被反复讨论、被反复补齐的原因。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scenes with filter -->
+  <section id="scenes" aria-labelledby="scenesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">02 / 名场面</span>
+        <h2 id="scenesTitle">六组名场面：我的雇主们总攻如何改变局面</h2>
+        <p>按类型筛选，或直接搜索关键词。每张卡片都对应一段与我的雇主们总攻直接相关的剧情节点，点击卡片左下角可标记“想细读”。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="名场面筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="决断">决断</button>
+        <button class="chip" data-filter="关系">关系</button>
+        <button class="chip" data-filter="危机">危机</button>
+        <div class="search-box">
+          <input type="search" id="sceneSearch" placeholder="搜索场面、人物或台词…" aria-label="搜索名场面">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="决断" data-key="雨夜 会议室 判断 决断 总攻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt="我的雇主们总攻在雨夜会议室内整理文件并作出判断" loading="lazy">
+            <span class="badge">决断</span>
+          </div>
+          <div class="card-body">
+            <h3>雨夜会议室：一句“先停一下”</h3>
+            <p>在所有人急着推进方案时，我的雇主们总攻叫停讨论，用三分钟重新对齐目标。这一幕被观众称为理解我的雇主们总攻的第一把钥匙。</p>
+            <span class="card-meta">第 1 篇章 · 关键节点</span>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-label="点赞这个名场面">♥ <span>128</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏这个名场面">☆ 想细读</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="关系" data-key="雇主 托付 信任 关系 团队 总攻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80" alt="我的雇主们总攻与多位雇主在桌旁交谈，体现托付关系" loading="lazy">
+            <span class="badge">关系</span>
+          </div>
+          <div class="card-body">
+            <h3>一张桌子，五份不同的托付</h3>
+            <p>不同诉求同时摆在桌上，我的雇主们总攻没有选择站队，而是为每条诉求标出时间成本。这种处理让“雇主”关系第一次显出互相尊重的底色。</p>
+            <span class="card-meta">第 2 篇章 · 关系转折</span>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-label="点赞这个名场面">♥ <span>96</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏这个名场面">☆ 想细读</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="危机" data-key="危机 午夜 电话 救援 总攻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80" alt="我的雇主们总攻在深夜接听紧急电话，神情专注" loading="lazy">
+            <span class="badge">危机</span>
+          </div>
+          <div class="card-body">
+            <h3>午夜来电：把最坏结果先说出口</h3>
+            <p>危机场面的高光不在补救，而在预判。我的雇主们总攻先把最坏结果讲清楚，再逐条给出应对，把恐慌转化成可执行的清单。</p>
+            <span class="card-meta">第 3 篇章 · 高压节点</span>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-label="点赞这个名场面">♥ <span>154</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏这个名场面">☆ 想细读</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="决断" data-key="选择 取舍 放弃 决断 总攻 方案">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" alt="我的雇主们总攻面对多份方案进行取舍决定的场景" loading="lazy">
+            <span class="badge">决断</span>
+          </div>
+          <div class="card-body">
+            <h3>两份方案，一次不留余地的取舍</h3>
+            <p>我的雇主们总攻当众删掉了看起来更漂亮的那条路线，理由是“它养不起长期”。这一幕之后，观众开始用“长期主义”形容我的雇主们总攻。</p>
+            <span class="card-meta">第 4 篇章 · 取舍时刻</span>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-label="点赞这个名场面">♥ <span>87</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏这个名场面">☆ 想细读</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="关系" data-key="对话 和解 边界 关系 总攻 沉默">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="我的雇主们总攻在安静对话中划定彼此的边界" loading="lazy">
+            <span class="badge">关系</span>
+          </div>
+          <div class="card-body">
+            <h3>沉默三十秒：把边界说清楚</h3>
+            <p>面对情绪化的质问，我的雇主们总攻选择先沉默再回应。这段戏被剪成大量二创，也让“我的雇主们总攻的克制”成为高频讨论点。</p>
+            <span class="card-meta">第 5 篇章 · 关系修复</span>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-label="点赞这个名场面">♥ <span>112</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏这个名场面">☆ 想细读</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="危机" data-key="收尾 善后 责任 危机 总攻 深夜">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=80" alt="我的雇主们总攻独自完成善后工作，体现责任意识" loading="lazy">
+            <span class="badge">危机</span>
+          </div>
+          <div class="card-body">
+            <h3>散场之后：独自收拾残局的人</h3>
+            <p>我的雇主们总攻在所有人离开后留下来补齐细节。这个安静的收尾，让“总攻”不再只是强势的代称，而多了一层承担的重量。</p>
+            <span class="card-meta">第 6 篇章 · 收束节点</span>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-label="点赞这个名场面">♥ <span>73</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏这个名场面">☆ 想细读</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-tip" id="emptyTip" hidden>没有找到与当前筛选匹配的名场面，试试切换分类或换一个关键词。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline" aria-labelledby="timelineTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">03 / 时间线</span>
+        <h2 id="timelineTitle">我的雇主们总攻的成长时间线</h2>
+        <p>从被误解的强势，到被认可的稳定，我的雇主们总攻的角色弧线由几个关键节点拼接而成。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="tl-year">起点 · 初登场</span>
+          <h3>被贴上“不好接近”的标签</h3>
+          <p>早期剧情里，我的雇主们总攻因为不爱解释、习惯独自处理问题，被周围人理解为难以沟通。观众此时看到的是距离感，而不是背后的判断力。</p>
+        </li>
+        <li>
+          <span class="tl-year">转折 · 第一次被托付</span>
+          <h3>接下别人不愿接的棘手委托</h3>
+          <p>我的雇主们总攻首次接手一件多方推诿的事情，用极有条理的推进方式完成。这次托付成为关系网络真正建立起来的起点。</p>
+        </li>
+        <li>
+          <span class="tl-year">深化 · 群像成型</span>
+          <h3>从一个人到一组人</h3>
+          <p>随着多位雇主陆续登场，我的雇主们总攻开始主动分配任务而非全部包揽。角色从“能扛的人”进化为“能让团队运转的人”。</p>
+        </li>
+        <li>
+          <span class="tl-year">高光 · 危机中的取舍</span>
+          <h3>在压力最大的时刻做出明确选择</h3>
+          <p>危机篇里，我的雇主们总攻放弃了更漂亮的方案，选择能长期维持的路线。这一幕让角色获得了“可靠”之外的评价：判断力。</p>
+        </li>
+        <li>
+          <span class="tl-year">回落 · 显出不完美</span>
+          <h3>过度承担带来的代价</h3>
+          <p>我的雇主们总攻也有判断失手的阶段，因为不愿把压力转给别人而独自硬扛。这段低谷让角色更可信，也让粉丝讨论变得更加立体。</p>
+        </li>
+        <li>
+          <span class="tl-year">当下 · 2026 冬</span>
+          <h3>重新定义“总攻”的含义</h3>
+          <p>近期讨论中，我的雇主们总攻被越来越多人视作一种关系状态：既能定调，也允许别人拥有自己的节奏。这也是本专题持续更新的原因。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section id="highlights" aria-labelledby="highlightsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">04 / 看点解析</span>
+        <h2 id="highlightsTitle">为什么我的雇主们总攻总能成为话题中心</h2>
+        <p>四个维度解释我的雇主们总攻的讨论度来源，也解释其为何适合被反复分析。</p>
+      </div>
+      <div class="highlight-grid">
+        <div class="highlight">
+          <div class="num" aria-hidden="true">01</div>
+          <div>
+            <h3>叙事功能：稳定的节奏锚点</h3>
+            <p>群像故事最怕节奏散乱，而我的雇主们总攻承担了锚点功能。每当多线并行到难以收束，角色的一次判断就能把叙事重新拉回主线，观众因此获得清晰感。</p>
+          </div>
+        </div>
+        <div class="highlight">
+          <div class="num" aria-hidden="true">02</div>
+          <div>
+            <h3>情感逻辑：先做事，再表态</h3>
+            <p>我的雇主们总攻很少用言语安抚人，而是用具体行动回应情绪。这种表达方式在讨论区被称为“总攻式温柔”，也让相关二创多集中在补写行动细节上。</p>
+          </div>
+        </div>
+        <div class="highlight">
+          <div class="num" aria-hidden="true">03</div>
+          <div>
+            <h3>关系张力：雇主与受托者的对等</h3>
+            <p>《我的雇主们》并非单向的上下级叙事，我的雇主们总攻恰恰在维护这种对等。他承接请求，也允许对方拒绝；他给出建议，但不强加结论。</p>
+          </div>
+        </div>
+        <div class="highlight">
+          <div class="num" aria-hidden="true">04</div>
+          <div>
+            <h3>讨论空间：留白足够多</h3>
+            <p>我的雇主们总攻的情绪很少被直白交代，大量状态靠动作与停顿完成。这种留白给了观众解读空间，也让关于我的雇主们总攻的讨论能够长期延续。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote / interactions -->
+  <section aria-labelledby="quoteTitle">
+    <div class="wrap">
+      <div class="quote-panel">
+        <span class="tagline" style="background:rgba(255,255,255,.15);color:#fff">05 / 一句话记住</span>
+        <h2 id="quoteTitle" style="color:#fff;font-size:clamp(1.3rem,2.4vw,1.75rem);margin:.4rem 0 1.2rem">关于我的雇主们总攻，最常被引用的一段话</h2>
+        <blockquote>
+          “先让最坏的结果有个去处，剩下的路才好走。”
+          <cite>—— 摘自《我的雇主们》讨论区高赞长评，谈我的雇主们总攻的判断方式</cite>
+        </blockquote>
+        <div class="click-actions">
+          <button class="action-btn" id="likePost" type="button">♥ 点赞 <span id="likeCount">231</span></button>
+          <button class="action-btn" id="copyLink" type="button">🔗 复制本页链接</button>
+          <button class="action-btn" id="shareBtn" type="button">↗ 分享提示</button>
+          <button class="action-btn" id="favPost" type="button">☆ 收藏专题</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">06 / 常见问题</span>
+        <h2 id="faqTitle">关于我的雇主们总攻的六个常见疑问</h2>
+        <p>整理自近期讨论区的高频提问，点击展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq">
+          <summary>“我的雇主们总攻”这个名字具体指什么？</summary>
+          <p>它把“我的雇主们”这一群像关系与“总攻”这一节奏掌控者的位置放在一起，指向作品中那位始终承担决断、把散乱局面收拢的角色。我的雇主们总攻既是一个身份描述，也是观众对该角色行为方式的概括。</p>
+        </details>
+        <details class="faq">
+          <summary>我的雇主们总攻为什么常被评价为“冷静”？</summary>
+          <p>我的雇主们总攻面对冲突时习惯先确认事实再回应，很少在情绪高点做决定。这种处理方式在旁观者看来就是冷静，但剧情里也交代了其背后的成本：大量压力被留给自己消化。</p>
+        </details>
+        <details class="faq">
+          <summary>我的雇主们总攻与多位雇主之间是什么关系？</summary>
+          <p>不是简单的上下级，更接近互相托付的协作关系。我的雇主们总攻承接请求，也尊重对方拒绝的权利；他会给出路径建议，但把最终选择留给当事人。这也是《我的雇主们》群像成立的基础。</p>
+        </details>
+        <details class="faq">
+          <summary>哪几场戏最适合第一次了解我的雇主们总攻？</summary>
+          <p>建议先看雨夜会议室的“先停一下”，再看午夜来电的危机处理，最后补上散场后独自善后的段落。三场戏分别对应我的雇主们总攻的判断力、应变力和责任感。</p>
+        </details>
+        <details class="faq">
+          <summary>我的雇主们总攻的人设是否过于完美？</summary>
+          <p>并不。我的雇主们总攻有明显的短板：信息不足时过度谨慎、习惯独自承担。这些设定让角色在关键节点出现过误判，也正是不完美之处让讨论保持活力。</p>
+        </details>
+        <details class="faq">
+          <summary>本专题之后还会更新哪些内容？</summary>
+          <p>后续将补充我的雇主们总攻与其他角色的对照分析、台词细节梳理以及观众投稿整理，保持每月一次的小幅更新，方便读者持续跟进。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comments -->
+  <section id="talk" aria-labelledby="talkTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">07 / 粉丝说</span>
+        <h2 id="talkTitle">读者谈我的雇主们总攻</h2>
+        <p>以下为讨论区精选留言，点击展开可查看更多。</p>
+      </div>
+      <div class="comment-panel">
+        <div class="comment-item">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div>
+            <b>林间慢走</b><time datetime="2026-11-28">2026-11-28</time>
+            <p>第一次注意到我的雇主们总攻，是因为他在会议室里叫停的那一下。别人都在加速，只有他敢让所有人先停下来。</p>
+          </div>
+        </div>
+        <div class="comment-item">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div>
+            <b>周末修片</b><time datetime="2026-11-30">2026-11-30</time>
+            <p>我的雇主们总攻最打动我的是散场之后那一段。没有人看见的时候还在补细节，这种人设才立得住。</p>
+          </div>
+        </div>
+        <div class="comment-more" id="commentMore">
+          <div class="comment-item">
+            <div class="avatar" aria-hidden="true">许</div>
+            <div>
+              <b>许你一页</b><time datetime="2026-12-01">2026-12-01</time>
+              <p>讨论我的雇主们总攻时总有人问谁更强，但我更在意他和雇主之间的边界感。他把选择权还给对方，这点很难得。</p>
+            </div>
+          </div>
+          <div class="comment-item">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div>
+              <b>陈皮三分甜</b><time datetime="2026-12-02">2026-12-02</time>
+              <p>我的雇主们总攻也有失手的时候，这段反而让我更愿意相信这个角色。不是神，只是一个习惯把压力留住的人。</p>
+            </div>
+          </div>
+        </div>
+        <button class="btn btn-ghost" id="commentToggle" type="button" style="margin-top:1rem">展开更多留言</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>我的雇主们 总攻</h4>
+        <p>本站为《我的雇主们》总攻人物专题，整理身份线索、名场面、时间线与讨论摘要，帮助读者快速建立对“我的雇主们总攻”的整体理解。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#profile">总攻档案</a></li>
+          <li><a href="#scenes">名场面</a></li>
+          <li><a href="#timeline">成长时间线</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更多阅读</h4>
+        <ul>
+          <li><a href="#highlights">看点解析</a></li>
+          <li><a href="#talk">粉丝说</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 我的雇主们 总攻专题 · 内容整理与更新</span>
+      <span>更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav toggle */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      var links = mainNav.querySelectorAll('a');
+      for(var i=0;i<links.length;i++){ links[i].classList.remove('active'); }
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* Filter + search */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var hint = document.getElementById('searchHint');
+  var searchInput = document.getElementById('sceneSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.getAttribute('data-cat') === currentCat);
+      var text = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var visible = catOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+    if(q || currentCat !== 'all'){
+      hint.textContent = '当前筛选结果：' + shown + ' 个名场面' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '');
+    } else {
+      hint.textContent = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* Like / fav on cards */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('span');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(btn.classList.toggle('liked')){
+        numEl.textContent = n + 1;
+        showToast('已点赞这个名场面');
+      } else {
+        numEl.textContent = n;
+        showToast('已取消点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent = '★ 已收藏';
+        showToast('已加入想细读清单');
+      } else {
+        btn.textContent = '☆ 想细读';
+        showToast('已移出想细读清单');
+      }
+    });
+  });
+
+  /* Post like */
+  var likePost = document.getElementById('likePost');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = parseInt(likeCount.textContent, 10) || 0;
+  likePost.addEventListener('click', function(){
+    var active = likePost.classList.toggle('active');
+    likeCount.textContent = active ? baseLikes + 1 : baseLikes;
+    showToast(active ? '感谢你的点赞' : '已取消点赞');
+  });
+
+  /* Fav post */
+  var favPost = document.getElementById('favPost');
+  favPost.addEventListener('click', function(){
+    var saved = favPost.classList.toggle('active');
+    showToast(saved ? '已收藏本专题' : '已取消收藏');
+  });
+
+  /* Copy link */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* Share */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '我的雇主们 总攻 人物专题',
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      showToast('分享提示：复制链接发给朋友，即可一起看我的雇主们总攻专题');
+    }
+  });
+
+  /* Comment expand */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentMore = document.getElementById('commentMore');
+  commentToggle.addEventListener('click', function(){
+    var open = commentMore.classList.toggle('open');
+    commentToggle.textContent = open ? '收起留言' : '展开更多留言';
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
